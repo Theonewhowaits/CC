@@ -128,5 +128,17 @@
 							/obj/structure/flora/roguegrass/herb/random = 3,
 							/obj/structure/flora/roguetree/pine = 2,
 						)
-	allowed_areas = list(/area/rogue/under/fridgepass, /area/rogue/outdoors/frozensettlement)
+	allowed_areas = list(/area/rogue/outdoors/fridgepass, /area/rogue/outdoors/frozensettlement)
 	spawnableTurfs = list(/turf/open/floor/rogue/grasscold = 20, /turf/open/floor/rogue/dirt = 20, /turf/open/floor/rogue/grassgrey = 20)
+
+/datum/mapGeneratorModule/townflora
+	clusterCheckFlags = CLUSTER_CHECK_NONE
+	allowed_turfs = list(/turf/open/floor/rogue/grasscold)
+	spawnableAtoms = list(/obj/structure/flora/grass/brown = 3,
+							/obj/structure/flora/grass/green = 3,
+							/obj/structure/flora/roguegrass/herb/random = 3,
+							/obj/structure/flora/roguetree/pine = 2,
+							/obj/structure/flora/roguegrass/bush = 3,
+						)
+	allowed_areas = list(/area/rogue/outdoors/town)
+	spawnableTurfs = list(/turf/open/floor/rogue/snow = 10, /turf/open/floor/rogue/dirt = 10)
